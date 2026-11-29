@@ -1,0 +1,86 @@
+ZeroCopy — Licencia de uso de versiones beta
+Copyright (c) 2026 Victor. Todos los derechos reservados.
+
+1. OBJETO
+
+Esta licencia regula el uso de los instaladores, ejecutables y demás archivos
+binarios de ZeroCopy que el titular distribuya públicamente (en adelante, "el
+Software"). El código fuente de ZeroCopy no forma parte de esta licencia, no se
+distribuye y no se concede derecho alguno sobre él.
+
+2. TITULARIDAD
+
+El Software y su código fuente son propiedad exclusiva del titular del
+copyright. Esta licencia no transfiere la propiedad del Software ni de ninguno
+de sus componentes, y no concede más derechos que los expresamente indicados en
+este documento.
+
+3. LICENCIA LIMITADA
+
+Se concede al usuario una licencia personal, no exclusiva, no transferible y
+revocable para instalar y ejecutar el Software en equipos de su titularidad,
+con el único fin de evaluarlo y utilizarlo conforme a su finalidad prevista.
+
+4. RESTRICCIONES
+
+El usuario no puede:
+
+  a) copiar, distribuir, publicar, alquilar, vender, sublicenciar ni poner a
+     disposición de terceros el Software, salvo autorización escrita del
+     titular;
+  b) modificar, adaptar, traducir ni crear obras derivadas del Software;
+  c) realizar ingeniería inversa, descompilar o desensamblar el Software,
+     salvo en la medida en que la ley aplicable lo permita de forma imperativa;
+  d) eliminar, ocultar o alterar avisos de copyright, marca o licencia;
+  e) utilizar el Software para prestar un servicio comercial a terceros sin
+     autorización escrita del titular.
+
+5. CONDICIÓN DE BETA
+
+El Software se distribuye como versión preliminar o beta. Puede contener
+errores, comportarse de forma distinta a versiones posteriores y no estar
+completo. El usuario reconoce que lo utiliza bajo su propia responsabilidad y
+que debe mantener copias de seguridad independientes de los archivos que
+manipule con él. La condición de beta no limita las restricciones de la sección
+4 ni las exclusiones de la sección 6.
+
+6. SIN GARANTÍAS
+
+El Software se proporciona "tal cual" y "según disponibilidad", sin garantía de
+ningún tipo, expresa o implícita, incluidas, entre otras, las garantías de
+comerciabilidad, idoneidad para un fin concreto, ausencia de errores o de
+virus, y no infracción de derechos de terceros. El titular no garantiza que el
+Software funcione de forma ininterrumpida ni que corrija todos sus defectos.
+
+7. LIMITACIÓN DE RESPONSABILIDAD
+
+En la máxima medida permitida por la ley aplicable, el titular no será
+responsable de daños directos, indirectos, incidentales, especiales,
+consecuenciales ni punitivos, ni de la pérdida de datos, beneficios o negocio,
+derivados del uso o de la imposibilidad de uso del Software, aunque hubiera
+sido advertido de la posibilidad de tales daños. Nada en esta licencia excluye
+responsabilidades que no puedan excluirse legalmente.
+
+8. ACTUALIZACIONES Y CAMBIOS
+
+El titular puede publicar actualizaciones, cambiar el Software o dejar de
+distribuirlo en cualquier momento. Las versiones posteriores pueden regirse por
+condiciones distintas; en tal caso, se indicará en la documentación que las
+acompañe.
+
+9. DURACIÓN Y TERMINACIÓN
+
+Esta licencia es válida mientras el usuario cumpla sus términos. El titular
+puede revocarla si se incumplen las secciones 3 o 4. Tras la terminación, el
+usuario debe dejar de usar el Software y eliminar las copias que conserve.
+
+10. LEGISLACIÓN APLICABLE
+
+Esta licencia se rige por la legislación aplicable en el domicilio del titular
+del copyright, sin perjuicio de las normas imperativas que resulten de
+aplicación en el domicilio del usuario.
+
+11. CONTACTO
+
+Para consultas sobre esta licencia, utiliza el medio de contacto publicado en
+el repositorio de distribución de ZeroCopy.

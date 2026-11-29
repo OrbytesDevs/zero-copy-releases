@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "version": "0.1.1.292",
+  "published": "2026-11-28T00:00:00Z",
+  "mandatory": false,
+  "installer": {
+    "url": "https://github.com/OrbytesDevs/zero-copy-releases/releases/download/v0.1.1.292/zc-setup.exe",
+    "sha256": "<hex>",
+    "size": 0
+  },
+  "publisher": "CN=<titular del certificado>",
+  "notes_url": "https://github.com/OrbytesDevs/zero-copy-releases/releases/tag/v0.1.1.292"
+}
